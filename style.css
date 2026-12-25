@@ -144,3 +144,15 @@ body,button,h1,h2,h3,p,dt,dd,em,#toast,#state,#guide{font-family:Vibes,cursive;f
 }
 @media(min-width:621px){#tracking{top:calc(var(--top) + 66px)}}
 @media(max-height:600px) and (orientation:landscape){#tracking{top:auto;bottom:var(--bottom)}video{width:72px;height:54px}}
+
+/* Show exactly the part of the frame being analysed, including the fingertips. */
+#tracking{width:clamp(100px,25vw,126px);background:#100e0bfd;pointer-events:none}
+#tracking video{width:100%;object-fit:contain;background:#050505}
+#tracking #landmarks{position:absolute;top:0;left:0;pointer-events:none}
+#tracking #state{display:block;line-height:1.45;font-size:21px;white-space:nowrap}
+#tracking progress{display:block;width:80%;height:5px;margin:0 auto 9px;accent-color:#f1cb7a}
+#tracking progress[hidden]{display:none}
+#tracking progress::-webkit-progress-bar{border-radius:4px;background:#4a3b24}
+#tracking progress::-webkit-progress-value{border-radius:4px;background:#ebcb87}
+@media(max-width:620px) and (orientation:portrait){#tracking{top:calc(var(--top) + 19vh);left:8px}}
+@media(max-height:600px) and (orientation:landscape){#tracking{left:30%;top:10px;bottom:auto;width:90px}#tracking #state{font-size:19px}}
