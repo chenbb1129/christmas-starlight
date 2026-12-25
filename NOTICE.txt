@@ -1,0 +1,5 @@
+Great Vibes from Google Fonts, SIL Open Font License 1.1 (OFL.txt)
+MediaPipe Tasks Vision 0.10.22-rc.20250304 and Hand Landmarker, Google LLC (Apache-2.0.txt)
+https://github.com/google-ai-edge/mediapipe
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+Three.js r160, MIT (three-LICENSE.txt)

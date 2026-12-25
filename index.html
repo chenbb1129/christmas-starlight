@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080706">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Merry Christmas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath fill=%27%23edc373%27 d=%27M16 0 5 16h5L2 28h12v4h4v-4h12l-8-12h5z%27/%3E%3C/svg%3E">
+<link rel="preload" href="vibes.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="scene">
+<canvas id="sky" aria-label="Tap to scatter the stars. Drag to rotate. Pinch to zoom."></canvas>
+<canvas id="dust" aria-hidden="true"></canvas><canvas id="star" aria-hidden="true"></canvas>
+<audio id="song" src="holiday.mp3" loop preload="metadata"></audio>
+<button class="circle" id="music" aria-label="Play Christmas music" aria-pressed="false">
+<svg viewBox="0 0 24 24"><path d="M9 17V6l11-2v11M9 9l11-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15.5" rx="3" ry="2.4"/></svg>
+<svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3"/></svg>
+</button>
+<header><h1>Merry Christmas</h1></header>
+<button class="circle" id="help" aria-label="Help"><svg viewBox="0 0 24 24"><path d="M8.6 8a3.5 3.5 0 0 1 6.9.7c0 3.1-3.5 2.9-3.5 5.4M12 18h.01" stroke-width="2"/></svg></button>
+<section id="tracking" hidden><video playsinline autoplay muted></video><span id="state"></span></section>
+<div id="toast" role="status" hidden></div>
+<footer><div class="wish"><em>May all your wishes come true.</em></div>
+<div id="hint"></div>
+<nav>
+<button class="circle" id="heart" aria-label="Heart" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.5 3.8 12C-1.9 5.7 6.7.1 12 6.4 17.3.1 25.9 5.7 20.2 12Z"/></svg></button>
+<button id="camera" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6.7 12.4V5.8a1.5 1.5 0 0 1 3 0v5M9.7 6.3V3.5a1.5 1.5 0 0 1 3 0v7M12.7 5.9a1.5 1.5 0 0 1 3 0v5M15.7 8a1.5 1.5 0 0 1 3 0v7.2c0 4.2-2.8 6.8-6.5 6.8-2.7 0-4.2-1-5.9-3.5L3 13.1c-.9-1.8 1.3-3 2.6-1.6l2.2 2.7"/></svg><span>Gestures</span></button>
+<button class="circle" id="reset" aria-label="Reset"><svg viewBox="0 0 24 24"><path d="M3.5 4.2v5h5M4 9a8.5 8.5 0 1 1 .5 7"/></svg></button>
+</nav>
+</footer>
+</main>
+<div id="shade" hidden>
+<section id="guide" role="dialog" aria-modal="true" aria-labelledby="title">
+<button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<h2 id="title">Follow the light</h2>
+<p>Tap to scatter the stars or bring them back. Drag to turn the tree. Pinch or scroll to zoom.</p>
+<p>Tap the music note to play or pause the Christmas waltz.</p>
+<h3>Hand gestures</h3>
+<dl><dt>Open palm</dt><dd>Scatter</dd><dt>Closed fist</dt><dd>Gather</dd><dt>Point and move</dt><dd>Rotate</dd><dt>Peace sign</dt><dd>Heart</dd></dl>
+<p>Hold your hand in view of the camera. Video stays on your device and is never saved.</p>
+<button id="ok">Got it</button>
+</section></div>
+<script>if(location.hash==="#wallpaper")document.body.classList.add("wallpaper")</script>
+<script src="three.min.js"></script>
+
+
+<script src="tree.js"></script>
+<script src="dust.js"></script>
+<script src="controls.js"></script>
+</body></html>
